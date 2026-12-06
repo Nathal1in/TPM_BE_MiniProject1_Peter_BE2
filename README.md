@@ -1,5 +1,5 @@
-# Campus Lost & Found
-A simple English website for reporting lost and found items on campus.
+# Campus Lost n Found
+A website to report lost and found items on campus!
 
 ## How to run
 Open the project folder in VS Code and run index.html using Live Server.
@@ -16,4 +16,4 @@ Add, edit and delete reports in a table. The form validates text, quantity, stat
 - src/ui/render.js: safe DOM rendering
 - src/app.js: event handlers
 
-Data resets when the page is refreshed. No database or email delivery is connected. Use fictional email addresses for demonstrations.
+Data resets when the page is refreshed, no database or email delivery is real. Uses fictional email addresses for demonstrations.
